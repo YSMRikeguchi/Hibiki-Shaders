@@ -1,6 +1,6 @@
 # Hibiki Shaders ❤️
 
-VFX, Toon and Aura shaders for VRChat avatars. Anime-style, AudioLink-ready, and rebuilt from scratch for **2.0**!
+AudioLink-ready VFX, Toon, and Aura shaders for VRChat avatars!
 
 ## What's Inside
 
