@@ -15,7 +15,7 @@ AudioLink-ready VFX, Toon, and Aura shaders for VRChat avatars!
 [**Add to VCC**](https://vcc.hibikivfx.com) ← Click here to add the repository to your VCC!
 
 ### Via VCC (Manual)
-1. Add this repository to your VCC: `https://ysmrikeguchi.github.io/Hibiki-Shaders/index.json`
+1. Add this repository to your VCC: `https://vcc.hibikivfx.com/index.json`
 2. Install the Hibiki Shaders package
 3. Import into your VRChat project
 
