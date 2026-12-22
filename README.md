@@ -1,15 +1,13 @@
 # Hibiki Shaders ❤️
 
-Advanced VFX, Toon, and Aura shaders for VRChat avatars featuring optimized anime-style rendering and comprehensive editor tools.
+VFX, Toon and Aura shaders for VRChat avatars. Anime-style, AudioLink-ready, and rebuilt from scratch for **2.0**!
 
 ## What's Inside
 
-**Three powerful shaders designed for VRChat:**
-- **Hibiki VFX** - Optimized for Shuriken particle system and trail renderers.
-- **Hibiki Toon** - For character / avatar models 
-- **Hibiki Aura** - Shader effects for characters / avatar models
-
-All shaders include multi-language editor support and comprehensive customization options (´｡• ᵕ •｡`) ❤️
+- **Hibiki VFX** - For particles, trails and effect meshes
+- **Hibiki VFX Distortion** - Bends and warps what's behind it
+- **Hibiki Toon** - For characters and avatars
+- **Hibiki Aura** - Auras, outlines and wireframes that go over your avatar
 
 ## Installation
 
@@ -22,16 +20,18 @@ All shaders include multi-language editor support and comprehensive customizatio
 3. Import into your VRChat project
 
 ### Manual Installation
-[Download the latest release](https://vcc.hibikivfx.com/download) and extract to your Assets folder.
+[Download the latest release](https://vcc.hibikivfx.com/download) and extract it into a new folder in your project's `Packages` folder, named `com.yoshimarovfx.hibiki`.
+
+### Updating from 1.x
+Update Hibiki in VCC like normal. Your old materials keep working on the Legacy shaders. Back up your project first!
 
 ## Features
 
-- **Trail Renderer Detection** - Automatically optimizes for trail renderers
-- **AudioLink Integration** - React to music and audio
-- **Advanced VFX Effects** - Erosion, distortion, glitch, and more
-- **Multi-Language Support** - English, Japanese, Korean, Chinese
-- **Comprehensive Editor Tools** - Intuitive shader GUI with presets
-- **Optimized Performance** - Built for VRChat's constraints
+- **AudioLink everywhere** - Link almost any number to the music, free on every shader
+- **Avatar converter** - `Hibiki > Convert Avatar to Hibiki...` moves an avatar's materials over for you
+- **Asset Packs** - Browse Hibiki packs right inside Unity
+- **Lots of effects** - Dissolve, glitch, distortion, fresnel, decals and more
+- **Five languages** - English, Japanese, Korean, Simplified Chinese and Traditional Chinese
 
 ## Support Hibiki
 
@@ -39,6 +39,8 @@ Premium features and priority support available through Patreon ❤️
 → [Support on Patreon](https://www.patreon.com/hibikivfx)
 
 ## Links
+
+Come hang out: [Discord](https://discord.gg/tDjmcgthsQ)
 
 Find Hibiki everywhere: [Hibiki Linktree](https://linktr.ee/hibikivfx)
 
