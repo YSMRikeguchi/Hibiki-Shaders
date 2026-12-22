@@ -30,6 +30,31 @@
           "license": "SEE LICENSE IN LICENSE.md",
           "url": "https://github.com/YSMRikeguchi/Hibiki-Shaders/releases/download/v2.0.2/com.yoshimarovfx.hibiki-2.0.2.zip",
           "zipSHA256": "47d95029120a5c1ede1020a5a8bcbf41d154c8963f45e5231f2ccb61c946e840"
+        },
+        "2.0.3": {
+          "name": "com.yoshimarovfx.hibiki",
+          "version": "2.0.3",
+          "displayName": "Hibiki Shaders",
+          "description": "Advanced VFX, Toon, and Aura shaders for VRChat avatars. Features optimized anime-style rendering, advanced VFX effects, and comprehensive editor tools with multi-language support.",
+          "unity": "2022.3",
+          "hideInEditor": false,
+          "author": {
+            "name": "YoshimaroVFX",
+            "url": "https://github.com/YSMRikeguchi"
+          },
+          "keywords": [
+            "shader",
+            "vfx",
+            "vrchat",
+            "toon",
+            "anime",
+            "hibiki",
+            "avatar",
+            "effects"
+          ],
+          "license": "SEE LICENSE IN LICENSE.md",
+          "url": "https://github.com/YSMRikeguchi/Hibiki-Shaders/releases/download/v2.0.3/com.yoshimarovfx.hibiki-2.0.3.zip",
+          "zipSHA256": "3054027ad91ed7b3f49eb0d0dfa0519dead2f1802cfc75b5df5d67e0c2ebde40"
         }
       }
     }
